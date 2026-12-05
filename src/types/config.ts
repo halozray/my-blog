@@ -600,6 +600,8 @@ export type FooterSocialLink = {
 };
 
 export type FooterBeianConfig = {
+	miit?: string; // 工信部 ICP 备案号，留空则不显示（显示时排在萌 ICP 前）
+	miitUrl?: string; // 工信部备案查询链接
 	icp: string; // ICP 备案号，留空则不显示
 	police: string; // 公安网备号，留空则不显示
 	policeIcon: string; // 公安备案图标路径

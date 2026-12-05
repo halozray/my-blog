@@ -152,12 +152,16 @@ const opensInNewTab = (href: string) => !/^(mailto:|tel:)/i.test(href);
 						</>
 					))}
 				</div>
-				{(beian.icp || beian.police) && (
+				{(beian.miit || beian.icp || beian.police) && (
 					<div class="site-footer__beian">
+						{beian.miit && (
+							<a href={beian.miitUrl} target="_blank" rel="noreferrer">{beian.miit}</a>
+						)}
+						{beian.miit && beian.icp && <span aria-hidden="true">/</span>}
 						{beian.icp && (
 							<a href={beian.icpUrl} target="_blank" rel="noreferrer">{beian.icp}</a>
 						)}
-						{beian.icp && beian.police && <span aria-hidden="true">/</span>}
+						{(beian.miit || beian.icp) && beian.police && <span aria-hidden="true">/</span>}
 						{beian.police && (
 							<a
 								class="site-footer__police-link"

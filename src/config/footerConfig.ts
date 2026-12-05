@@ -27,6 +27,8 @@ export const footerConfig: FooterConfig = {
 
 	// 备案信息（icp/police 留空则不显示对应条目）
 	beian: {
+		miit: "苏ICP备2026097852号",
+		miitUrl: "https://beian.miit.gov.cn/",
 		icp: "萌ICP备20260663号",
 		police: "",
 		policeIcon: "",
